@@ -1,4 +1,4 @@
-# Ultra-long-range Polycomb-coupled interactions underlie subtype identity of human cortical neurons
+# Ultra-long-range Polycomb contacts between broad unmethylated regions strengthen during human cortical neuron maturation
 
  This is a repository with custom code used in a [Pletenev, Vaulin et al., bioRxiv, 2025](https://doi.org/10.1101/2025.11.05.686502)
 
