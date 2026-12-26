@@ -21,6 +21,7 @@ conda activate <env_name>
 | `conda_envs/scrnaseq.yml` | `scrnaseq_env` | scRNA-seq analysis |
 | `conda_envs/hictk.yml` | `hictk` | hictk-based Hi-C processing |
 | `conda_envs/hic_nikita.yml` | `hic-env` | Hi-C preprocessing |
+| `conda_envs/methylation.yml` | `meth` | DNA methylation profiles around TSSs (numpy, pandas, scipy, pyBigWig) |
 
 Run Jupyter notebooks with:
 ```bash
@@ -44,6 +45,11 @@ jupyter notebook
 
 - `code/Loops_vs_Expression/scripts/my_network_utils.py` — network/graph utilities for loop analysis
 
+- `code/methylation/scripts/` — command-line steps that turn allc tables into counts in 100 bp bins:
+  - `allc_to_bins.sh` — keeps the CG context of one allc file and counts in fixed windows
+  - `merge_bins.py` — sums subtype counts into EN, IN and NEU for each stage
+  - `npz_to_bigwig.py` — mCG bigWig tracks for the genome browser panels
+
 ### Analysis pipeline (notebook sequence)
 
 **Data preprocessing:**
@@ -62,9 +68,10 @@ jupyter notebook
 7. `3D_genome_in_development.Heffel2024.ipynb`
 8. `brain_scRNA-seq.herring2022.ipynb`
 9. `Loops_vs_Expression/` notebooks 8–9
+10. `methylation/DNA_methylation_around_TSS.Heffel2024.ipynb` — mCG profiles around TSSs of PcG-anchor genes across four developmental stages
 
 **ChIP-seq analysis:**
-10. `cgi_motifs.ipynb`, `ctcf_and_polycomb_loops_compare.ipynb`, `interval_clusterisation_by_chipseq_signal.ipynb`, `polycomb_dots_amount_with_chipseq_signal.ipynb`
+11. `cgi_motifs.ipynb`, `ctcf_and_polycomb_loops_compare.ipynb`, `interval_clusterisation_by_chipseq_signal.ipynb`, `polycomb_dots_amount_with_chipseq_signal.ipynb`
 
 ### Key data formats
 - Hi-C data: `.cool`/`.mcool` (cooler format), accessed via `cooler.Cooler`
