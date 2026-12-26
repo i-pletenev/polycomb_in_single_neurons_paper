@@ -22,6 +22,7 @@ conda activate <env_name>
 | `conda_envs/hictk.yml` | `hictk` | hictk-based Hi-C processing |
 | `conda_envs/hic_nikita.yml` | `hic-env` | Hi-C preprocessing |
 | `conda_envs/methylation.yml` | `meth` | DNA methylation profiles around TSSs (numpy, pandas, scipy, pyBigWig) |
+| `conda_envs/chromhmm.yml` | `chromhmm` | ChromHMM chromatin states (ChromHMM 1.28, bioframe, pyBigWig, samtools, bedtools, nextflow) |
 
 Run Jupyter notebooks with:
 ```bash
@@ -50,6 +51,10 @@ jupyter notebook
   - `merge_bins.py` — sums subtype counts into EN, IN and NEU for each stage
   - `npz_to_bigwig.py` — mCG bigWig tracks for the genome browser panels
 
+- `code/ChromHMM/scripts/` — helpers for the ChromHMM analysis:
+  - `chromhmm_utils.py` — reading ChromHMM output, state domains vs PcG anchors (precision/sensitivity), comparison with Roadmap E073, editable heatmap panels
+  - `select_marks.py` — splits merged binary files into mark sets of alternative models
+
 ### Analysis pipeline (notebook sequence)
 
 **Data preprocessing:**
@@ -72,6 +77,9 @@ jupyter notebook
 
 **ChIP-seq analysis:**
 11. `cgi_motifs.ipynb`, `ctcf_and_polycomb_loops_compare.ipynb`, `interval_clusterisation_by_chipseq_signal.ipynb`, `polycomb_dots_amount_with_chipseq_signal.ipynb`
+
+**Chromatin states:**
+12. `ChromHMM/` scripts 0–3 and `4_PcG_contact_color.ipynb` — main 12-state neuronal model, PcG contact color (Figure 5J–L, Tables S6–S7) and alternative models
 
 ### Key data formats
 - Hi-C data: `.cool`/`.mcool` (cooler format), accessed via `cooler.Cooler`
