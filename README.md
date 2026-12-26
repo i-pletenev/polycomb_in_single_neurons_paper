@@ -42,8 +42,8 @@ Here, we conduct a reanalysis of the snm3C-seq data from Heffel et al. together 
 ### Chromatin states at Polycomb anchors (ChromHMM)
 Here, we segment the neuronal genome into chromatin states with ChromHMM and identify the state that marks PcG anchors.
 
-- [ChromHMM](code/ChromHMM), scripts 0 - 3 and notebook 4
-  
+- [ChromHMM](code/ChromHMM), scripts 0 - 4
+
 # Data 
 
 In this paper we identified a list of 263 Polycomb anchors. The list of anchors with annotated corresponding genes is located in [data/polycomb_dot_anchors.5kb.16_06_25.csv](data/polycomb_dot_anchors.5kb.16_06_25.csv)
