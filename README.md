@@ -31,7 +31,7 @@ Here, we conduct a reanalysis of the snm3C-seq data from Heffel et al. together 
 - [3D_genome_in_development.Heffel2024.ipynb](code/3D_genome_in_development.Heffel2024.ipynb)
 - [brain_scRNA-seq.herring2022.ipynb](code/brain_scRNA-seq.herring2022.ipynb)
 - [Loops_vs_Expression](code/Loops_vs_Expression), notebooks 8 - 9
-
+- [methylation/DNA_methylation_around_TSS.ipynb](code/methylation/DNA_methylation_around_TSS.ipynb), with the preprocessing scripts in [methylation/scripts](code/methylation/scripts)
  
 ### ChIP-seq data analysis for Polycomb anchors
 - [cgi_motifs.ipynb](code/cgi_motifs.ipynb)
