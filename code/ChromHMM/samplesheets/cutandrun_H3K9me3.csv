@@ -1,0 +1,3 @@
+group,replicate,fastq_1,fastq_2,control
+igg_neun_DA736,1,fastq/SRR21227648_1.fastq.gz,fastq/SRR21227648_2.fastq.gz,
+H3K9me3_neun_DA736,1,fastq/SRR21227649_1.fastq.gz,fastq/SRR21227649_2.fastq.gz,igg_neun_DA736
