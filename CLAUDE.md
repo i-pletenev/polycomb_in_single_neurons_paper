@@ -79,7 +79,7 @@ jupyter notebook
 11. `cgi_motifs.ipynb`, `ctcf_and_polycomb_loops_compare.ipynb`, `interval_clusterisation_by_chipseq_signal.ipynb`, `polycomb_dots_amount_with_chipseq_signal.ipynb`
 
 **Chromatin states:**
-12. `ChromHMM/` scripts 0–3 and `4_PcG_contact_color.ipynb` — main 12-state neuronal model, PcG contact color (Figure 5J–L, Tables S6–S7) and alternative models
+12. `ChromHMM/` scripts 0–4 (`4_figures_and_tables.py` makes Figure 5J–L and Tables S6–S7) — main 12-state neuronal model, PcG contact color and alternative models
 
 ### Key data formats
 - Hi-C data: `.cool`/`.mcool` (cooler format), accessed via `cooler.Cooler`
