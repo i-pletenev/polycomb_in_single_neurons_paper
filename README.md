@@ -38,6 +38,7 @@ Here, we conduct a reanalysis of the snm3C-seq data from Heffel et al. together 
 - [ctcf_and_polycomb_loops_compare.ipynb](code/ctcf_and_polycomb_loops_compare.ipynb)
 - [interval_clusterisation_by_chipseq_signal.ipynb](code/interval_clusterisation_by_chipseq_signal.ipynb)
 - [polycomb_dots_amount_with_chipseq_signal.ipynb](code/polycomb_dots_amount_with_chipseq_signal.ipynb)
+- [h3k27me3_umr_polycomb_anchors.ipynb](code/h3k27me3_umr_polycomb_anchors.ipynb)
 
 ### Chromatin states at Polycomb anchors (ChromHMM)
 Here, we segment the neuronal genome into chromatin states with ChromHMM and identify the state that marks PcG anchors.
