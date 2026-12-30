@@ -50,6 +50,7 @@ jupyter notebook
   - `allc_to_bins.sh` — keeps the CG context of one allc file and counts in fixed windows
   - `merge_bins.py` — sums subtype counts into EN, IN and NEU for each stage
   - `npz_to_bigwig.py` — mCG bigWig tracks for the genome browser panels
+  - `MethylSeekR_umr_calling.R` — calls UMRs in the Cortex-Neuron samples of the DNA methylation atlas (GSE186458)
 
 - `code/ChromHMM/scripts/` — helpers for the ChromHMM analysis:
   - `chromhmm_utils.py` — reading ChromHMM output, state domains vs PcG anchors (precision/sensitivity), comparison with Roadmap E073, editable heatmap panels
